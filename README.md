@@ -188,7 +188,7 @@ for bloque, grupo in df.groupby("Bloque"):
 # ===============================
 
 ruta_descargas = os.path.join(os.path.expanduser("~"), "Downloads")
-ruta_salida = os.path.join(ruta_descargas, "viajes_resultado.xlsx")
+ruta_salida = os.path.join(ruta_descargas, "viajes_marcado_H2.xlsx")
 
 df.to_excel(ruta_salida, index=False)
 
