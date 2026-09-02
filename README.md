@@ -7,7 +7,7 @@ import os
 # ===============================
 # CARGA DE ARCHIVO
 # ===============================
-RUTA_ARCHIVO = r"C:\Users\DELL\Downloads\viajes.xlsx"
+RUTA_ARCHIVO = r"C:\Users\ferna\Downloads\viajes.xlsx"
 df = pd.read_excel(RUTA_ARCHIVO)
 
 # ===============================
